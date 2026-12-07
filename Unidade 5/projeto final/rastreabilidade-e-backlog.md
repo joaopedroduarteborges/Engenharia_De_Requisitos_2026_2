@@ -1,12 +1,6 @@
-# Análise de rastreabilidade e backlog — PK Estética Automotiva
 
 
-
-## Conclusão
-
-**Há rastreabilidade parcial, mas não uma cadeia formal e completa.** O projeto relaciona problemas e necessidades a funcionalidades, telas e módulos do código. Também registra comportamentos que podem servir como critérios de aceitação e aponta entregas de software. Porém, a documentação consultada não apresenta identificadores estáveis de requisitos, histórias de usuário formalizadas, critérios de aceitação organizados por história nem uma matriz que ligue cada item às entregas e testes.
-
-Assim, a tabela abaixo é uma **rastreabilidade inicial reconstruída** a partir das fontes. Os IDs `RF-*`, `HU-*` e `CA-*` foram criados para organizar esta análise; **não são IDs originais do grupo**. Os critérios foram sintetizados/inferidos da documentação existente e precisam ser validados pelo grupo e pelo responsável da disciplina.
+Assim, a tabela abaixo é uma **rastreabilidade inicial reconstruída** a partir das fontes. Os IDs `RF-*`, `HU-*` e `CA-*` foram criados para organizar esta análise; **não são IDs originais do grupo**. 
 
 ## Fontes originais
 
@@ -81,10 +75,3 @@ Itens classificados por prioridade recomendada. Prioridade, estimativa, respons�
 | BL-09 | P2 | Consolidar evidências de acessibilidade e responsividade. | Registrar resultados por página/tema e correções; testar teclado, leitor de tela, celular, contraste e movimento reduzido. | RF-10; CSS/HTML/README. |
 | BL-10 | P2 | Relacionar entregas às versões e evidências. | Cada release/entrega aponta requisitos incluídos, commit/build, testes executados e limitações conhecidas. | README, `docs/roteiro-capturas.md`, `docs/roteiro-video.md` e histórico Git. |
 
-## Recomendações para manter a rastreabilidade
-
-1. Validar esta matriz contra os PDFs originais da Unidade 5, especialmente a especificação e o diagrama de casos de uso.
-2. Adotar IDs estáveis (por exemplo `RF-04`, `HU-04`, `CA-04.1`, `CT-04.1`) e registrar os mesmos IDs nos testes e nas entregas.
-3. Separar **requisito** (o que o sistema deve fazer), **critério de aceitação** (como demonstrar que atende) e **teste/evidência** (resultado observado).
-4. Manter estado e prioridade visíveis no backlog (rascunho, aprovado, em andamento, concluído, bloqueado), com responsável e versão de entrega.
-5. Não considerar uma funcionalidade descrita como automaticamente testada: vincular cada critério à evidência de execução correspondente.
