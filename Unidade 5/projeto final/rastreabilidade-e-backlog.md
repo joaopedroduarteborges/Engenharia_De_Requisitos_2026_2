@@ -1,8 +1,6 @@
 # Análise de rastreabilidade e backlog — PK Estética Automotiva
 
-**Repositórios analisados:** [Engenharia_De_Requisitos_2026_2](https://github.com/joaopedroduarteborges/Engenharia_De_Requisitos_2026_2) e [pk-estetica-automotiva](https://github.com/joaopedroduarteborges/pk-estetica-automotiva).  
-**Escopo:** arquivos e documentação disponíveis nos repositórios. Os PDFs da Unidade 5 foram identificados no índice, mas seu conteúdo não foi extraído nesta análise.  
-**Data:** 7 de dezembro de 2026.
+
 
 ## Conclusão
 
